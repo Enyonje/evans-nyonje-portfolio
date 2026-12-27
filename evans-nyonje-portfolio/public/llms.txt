@@ -1,0 +1,25 @@
+# Evans Nyonje
+
+> Production AI Engineer, Full-Stack Developer (Next.js, TypeScript, Node.js, PostgreSQL), and DevOps Specialist based in Nairobi County, Kenya (EAT, UTC+3) with UK, EU, and global overlap.
+
+## Contact & Verified Profiles
+- Email: nyonjeevans@gmail.com
+- LinkedIn: https://www.linkedin.com/in/evansnyonje
+- GitHub: https://github.com/Enyonje
+- Flagship Platform: https://nexusthecore.com
+
+## Services & Engagement Models
+- Fixed-scope MVP and AI pilot builds
+- Production hardening for AI prototypes, agents, and webhook workflows
+- Full-stack SaaS development (Next.js App Router, React, TypeScript, Node.js, Fastify, NestJS, PostgreSQL, Prisma)
+- Cloud deployment and DevOps (Docker, Vercel, Render, Google Cloud Run, AWS)
+- Ongoing part-time technical retainers
+
+## Shipped Systems
+- [Nexus Core](https://nexusthecore.com): Multi-module AI SaaS platform and agentic workflow ecosystem.
+- [LeadRescue AI](https://nexusthecore.com): WhatsApp and email revenue recovery platform for missed calls, web forms, and stalled enquiries, with multi-currency tracking (KES, USD, GBP, EUR).
+- Sales Assistant AI: AI-assisted sales workflow and pipeline platform (React, Node.js, Prisma, PostgreSQL).
+- SocialOps AI: Multi-platform social media automation and workflow engine (Node.js, TypeScript, PostgreSQL, Prisma).
+- ClipBounty: Web platform connecting short-form clip creators with performance-driven campaigns.
+- TubePilot: Monorepo YouTube production and media automation app (Next.js).
+- Deriv Bot & Risk Engine: TypeScript and Next.js trading execution terminal with risk circuit breakers.

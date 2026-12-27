@@ -1,5 +1,9 @@
-User-agent: *
-Allow: /
-Disallow: /admin.html
-
-Sitemap: https://evansnyonje.nexusthecore.com/sitemap.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <url>
+    <loc>https://evansnyonje.nexusthecore.com</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
